@@ -5,6 +5,7 @@ import Planets from './components/Planets'
 import Countdown from './components/Countdown'
 import Nebulae from './components/Nebulae'
 import Timeline from './components/Timeline'
+import SightingsLog from './components/SightingsLog'
 import Footer from './components/Footer'
 import './App.css'
 
@@ -19,6 +20,7 @@ export default function App() {
         <Countdown />
         <Nebulae />
         <Timeline />
+        <SightingsLog />
       </main>
       <Footer />
     </div>

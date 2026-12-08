@@ -1,0 +1,19 @@
+{
+  "name": "cosmos-sightings-microservice",
+  "version": "1.0.0",
+  "description": "Microservicio REST en Node.js + Express + MySQL para la Bitácora de Avistamientos Cósmicos de Cosmos Explorer",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "helmet": "^8.0.0",
+    "mysql2": "^3.11.5",
+    "pg": "^8.23.1"
+  }
+}

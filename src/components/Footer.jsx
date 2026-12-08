@@ -27,8 +27,13 @@ export default function Footer() {
             <div className={styles.linkGroup}>
               <h4 className={styles.groupTitle}>Explorar</h4>
               <ul>
-                {['Planetas', 'Nebulosas', 'Eclipses', 'Timeline'].map(l => (
-                  <li key={l}><a href={`#${l.toLowerCase()}`} className={styles.link}>{l}</a></li>
+                {[
+                  { label: 'Planetas', href: '#planetas' },
+                  { label: 'Nebulosas', href: '#nebulosas' },
+                  { label: 'Eclipses', href: '#eclipse' },
+                  { label: 'Bitácora', href: '#bitacora' },
+                ].map(l => (
+                  <li key={l.label}><a href={l.href} className={styles.link}>{l.label}</a></li>
                 ))}
               </ul>
             </div>

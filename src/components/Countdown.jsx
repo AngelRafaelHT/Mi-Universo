@@ -1,8 +1,8 @@
 import { useState, useEffect } from 'react'
 import styles from './Countdown.module.css'
 
-// Next total solar eclipse visible from N. America: August 12, 2026
-const ECLIPSE_DATE = new Date('2026-08-12T18:00:00Z')
+// Next total solar eclipse: August 2, 2027 (longest land totality of the 21st century)
+const ECLIPSE_DATE = new Date('2027-08-02T10:07:00Z')
 
 function getTimeLeft() {
   const now = new Date()
@@ -43,14 +43,14 @@ export default function Countdown() {
             <span className={styles.tag}>Próximo evento cósmico</span>
             <h2 className={styles.title}>Eclipse Solar Total</h2>
             <p className={styles.desc}>
-              El <strong>12 de agosto de 2026</strong>, la Luna oscurecerá completamente
-              el Sol sobre España, Portugal, Islandia y el Atlántico Norte.
-              Una vez en la vida, el cielo se apagará en pleno día.
+              El <strong>2 de agosto de 2027</strong>, la Luna oscurecerá completamente
+              el Sol durante más de 6 minutos sobre el sur de España, Marruecos, Egipto y Arabia Saudita.
+              Será el eclipse solar total más largo en tierra del siglo XXI.
             </p>
             <div className={styles.path}>
               <span className={styles.pathLabel}>Ruta de totalidad</span>
               <div className={styles.pathCities}>
-                {['Reikiavik', 'Madrid', 'Valencia', 'Palma', 'Argel'].map(c => (
+                {['Cádiz', 'Tánger', 'Túnez', 'Lúxor', 'Yeda'].map(c => (
                   <span key={c} className={styles.city}>📍 {c}</span>
                 ))}
               </div>

@@ -1,7 +1,14 @@
 import { useState, useEffect } from 'react'
 import styles from './Navbar.module.css'
 
-const links = ['Inicio', 'Planetas', 'Nebulosas', 'Exploración', 'Contacto']
+const links = [
+  { label: 'Inicio', href: '#inicio' },
+  { label: 'Planetas', href: '#planetas' },
+  { label: 'Nebulosas', href: '#nebulosas' },
+  { label: 'Exploración', href: '#exploración' },
+  { label: 'Bitácora', href: '#bitacora' },
+  { label: 'Contacto', href: '#contacto' },
+]
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false)
@@ -23,20 +30,20 @@ export default function Navbar() {
 
         <ul className={`${styles.links} ${menuOpen ? styles.open : ''}`}>
           {links.map(link => (
-            <li key={link}>
+            <li key={link.label}>
               <a
-                href={`#${link.toLowerCase()}`}
+                href={link.href}
                 className={styles.link}
                 onClick={() => setMenuOpen(false)}
               >
-                {link}
+                {link.label}
               </a>
             </li>
           ))}
         </ul>
 
-        <a href="#exploración" className={styles.cta}>
-          Explorar ahora
+        <a href="#bitacora" className={styles.cta}>
+          Registrar avistamiento
         </a>
 
         <button
